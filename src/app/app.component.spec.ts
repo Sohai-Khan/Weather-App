@@ -27,3 +27,6 @@ describe('AppComponent', () => {
     expect(compiled.querySelector('.content span')?.textContent).toContain('weather-app app is running!');
   });
 });
+
+
+
